@@ -1,0 +1,61 @@
+label,email_text
+phishing,Urgent: Your account will be suspended. Verify your password immediately at http://secure-account-verify.example/login
+phishing,Your package delivery failed. Pay the small redelivery fee now: http://parcel-fee.example
+phishing,Congratulations! You won a gift card. Claim your prize before it expires at http://claim-reward.example
+phishing,Your bank account is locked. Confirm your PIN and login details at http://bank-alert.example
+phishing,Action required: unusual sign in detected. Click here to restore access http://security-check.example
+phishing,Final warning: invoice overdue. Open the attachment and pay immediately.
+phishing,Your mailbox is full. Sign in now to increase storage http://mailbox-upgrade.example
+phishing,Payroll update: submit your bank details today using this link http://hr-payroll.example
+phishing,Reset your password now or your account will be deleted http://password-reset.example
+phishing,Your subscription payment failed. Update your card information at http://billing-fix.example
+phishing,Important: you have been selected for a cash reward. Send your details to claim.
+phishing,Unusual activity detected. Verify your identity immediately to avoid permanent suspension.
+phishing,Your tax refund is ready. Enter your personal information to receive the payment.
+phishing,CEO request: purchase gift cards urgently and email the codes back to me.
+phishing,Your cloud storage will be removed today. Login to keep your files safe.
+phishing,Security notice: confirm your account credentials at http://account-confirm.example
+phishing,Your payment is pending. Provide your card number and CVV to release the order.
+phishing,Act now! Limited time offer. Click the link and claim your exclusive reward.
+phishing,Your social media account has violated policy. Appeal immediately at http://appeal-now.example
+phishing,Please review this secure document and sign in with your email password.
+phishing,Your account access expires today. Validate your username and password.
+phishing,Failed delivery notification: pay customs charge to receive your parcel.
+phishing,Your bank needs you to verify your account details immediately.
+phishing,Free voucher waiting! Click to claim before midnight.
+phishing,Suspicious transaction blocked. Reply with your OTP to cancel it.
+phishing,Your invoice is attached. Enable macros and sign in to view the document.
+phishing,Confirm your identity to avoid account closure. Use the link below.
+phishing,Your device is infected. Call this support number and provide remote access.
+phishing,Payment failed. Update billing details now to avoid service interruption.
+phishing,Exclusive investment return guaranteed. Send funds today to secure your place.
+safe,"Hi team, please find the agenda for tomorrow's project meeting. Let me know if you have questions."
+safe,Your monthly account statement is ready. Sign in through the official app to view it.
+safe,Thanks for your order. Your receipt is attached for your records.
+safe,Reminder: our department meeting begins at 10 AM in Room 204.
+safe,Your library book is due next Friday. You can renew it through the university portal.
+safe,Here are the lecture notes from today's class. Please review before the next session.
+safe,Your appointment is confirmed for Tuesday at 3 PM. Contact the clinic if you need to reschedule.
+safe,The team has shared the updated project timeline in the company workspace.
+safe,"Your password was changed successfully. If you did not make this change, contact support using the official website."
+safe,Thank you for completing the survey. Your feedback has been recorded.
+safe,Please review the attached minutes from last week's meeting.
+safe,Your order has shipped. You can track it from your order history in the official store.
+safe,Your course registration is complete. The timetable is available in the student portal.
+safe,"Hi Alex, are we still meeting for lunch tomorrow? Let me know what time works."
+safe,Your electricity bill is available in your account. The due date is shown on the official provider portal.
+safe,The weekly newsletter is ready. You can unsubscribe using the link in the footer.
+safe,Your event ticket confirmation is attached. Please show the QR code at the entrance.
+safe,Thanks for submitting the assignment. Your instructor will share feedback next week.
+safe,Please find the draft report attached. Comments are welcome by Thursday.
+safe,Your two-factor authentication settings were updated from your account security page.
+safe,Welcome to the course. The reading list is available on the learning platform.
+safe,The support team has received your request and will respond within two business days.
+safe,Your hotel reservation is confirmed. The booking details are available in your account.
+safe,Please use the normal company expense portal to submit receipts by month end.
+safe,Your delivery is complete. Thank you for shopping with us.
+safe,The agenda and slides are available in the shared team folder.
+safe,Your exam schedule has been published on the university website.
+safe,Thank you for attending the webinar. The recording will be shared with registered attendees.
+safe,Your subscription renews next month. You can manage preferences in your account settings.
+safe,"Hi everyone, the lab session is moved to Friday. Please check the updated timetable."

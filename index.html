@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PhishGuard | Email Threat Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="/"><span class="brand-mark">P</span><span>PHISH<span class="accent">GUARD</span><small>EMAIL THREAT INTELLIGENCE</small></span></a>
+    <div class="top-status"><span class="pulse"></span> LOCAL MODEL ACTIVE</div>
+  </header>
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow"><span></span> MACHINE LEARNING SECURITY LAB</div>
+      <h1>Think before<br><span>you click.</span></h1>
+      <p class="hero-copy">Analyze suspicious messages with a machine-learning model that looks for deceptive language, risky links, and common phishing signals.</p>
+    </section>
+    <section class="workspace">
+      <div class="panel analyzer">
+        <div class="panel-head"><div><span class="step">01 / ANALYSIS</span><h2>Inspect an email</h2></div><span class="shield">⌁</span></div>
+        <form method="POST">
+          <label for="email_text">EMAIL CONTENT</label>
+          <textarea id="email_text" name="email_text" placeholder="Paste the email subject and message here..." required>{{ email_text }}</textarea>
+          <div class="input-hint"><span>⌁</span> Tip: include the message text and any URLs for a more useful analysis.</div>
+          <button type="submit"><span>Analyze message</span><span class="arrow">↗</span></button>
+        </form>
+        {% if result %}
+        <div class="result {% if result.is_phishing %}danger{% else %}safe{% endif %}">
+          <div class="result-top">
+            <div><span class="step">02 / MODEL VERDICT</span><h3>{% if result.is_phishing %}Potential phishing detected{% else %}Likely safe message{% endif %}</h3></div>
+            <span class="verdict-icon">{% if result.is_phishing %}⚠{% else %}✓{% endif %}</span>
+          </div>
+          <div class="confidence"><div><span>MODEL CONFIDENCE</span><strong>{{ result.confidence }}%</strong></div><div class="track"><i style="width: {{ result.confidence }}%"></i></div></div>
+          <div class="signals">
+            <div><span>URLs found</span><b>{{ result.details.url_count }}</b></div>
+            <div><span>HTTP links</span><b>{{ result.details.http_url_count }}</b></div>
+            <div><span>Keyword matches</span><b>{{ result.details.keyword_count }}</b></div>
+          </div>
+          {% if result.details.suspicious_keywords %}
+          <p class="keyword-line"><span>KEYWORDS</span> {{ result.details.suspicious_keywords|join(", ") }}</p>
+          {% endif %}
+          {% if result.details.domains %}
+          <p class="keyword-line"><span>LINK DOMAINS</span> {{ result.details.domains|join(", ") }}</p>
+          {% endif %}
+          <p class="disclaimer">This is an educational prediction, not a guarantee. Verify suspicious messages through an official channel.</p>
+        </div>
+        {% endif %}
+      </div>
+      <aside class="side-column">
+        <div class="panel model-card">
+          <span class="step">MODEL OVERVIEW</span><h2>Learning engine</h2>
+          <div class="model-name"><span class="model-icon">✳</span><div><b>Logistic Regression</b><small>TF-IDF + engineered signals</small></div></div>
+          <div class="metric"><span>Held-out test accuracy</span><strong>{{ metrics.accuracy }}<small>%</small></strong></div>
+          <div class="metric"><span>Dataset examples</span><strong>{{ metrics.sample_count }}</strong></div>
+          <div class="metric"><span>Test examples</span><strong>{{ metrics.test_size }}</strong></div>
+          <div class="matrix-title">CONFUSION MATRIX <small>Actual rows · Predicted columns</small></div>
+          <div class="matrix-labels"><span></span><span>Safe</span><span>Phishing</span></div>
+          <div class="matrix-row"><span>Safe</span><b>{{ metrics.confusion_matrix[0][0] }}</b><b>{{ metrics.confusion_matrix[0][1] }}</b></div>
+          <div class="matrix-row"><span>Phishing</span><b>{{ metrics.confusion_matrix[1][0] }}</b><b>{{ metrics.confusion_matrix[1][1] }}</b></div>
+          <p class="tiny-note">Metrics are calculated from the included sample dataset and may change when you add examples.</p>
+        </div>
+        <div class="panel checklist">
+          <span class="step">SIGNALS CHECKED</span>
+          <div> <i>✓</i> Suspicious keywords</div><div><i>✓</i> URL count and link type</div><div><i>✓</i> IP-address URLs</div><div><i>✓</i> Urgency and message patterns</div>
+        </div>
+      </aside>
+    </section>
+    <footer><span>PHISHGUARD <b>•</b> CYBERSECURITY MINI PROJECT</span><span>BUILT FOR LEARNING · RUNS LOCALLY</span></footer>
+  </main>
+</body>
+</html>
